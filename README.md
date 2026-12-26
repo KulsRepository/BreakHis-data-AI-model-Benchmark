@@ -6,12 +6,6 @@ The detailed description of the project is kept in the file 'BreakHis data inter
   <img src="images/breast cancer classes.png" alt="if the following image didnt show then this text should be seen" width="700">
 </p>
 
-The Area-Under-Curve (AUC) per frozen model can be seen in the following graph:
-
-<p align="center">
-  <img src="images/AUC per frozen model.png" alt="if the following image didnt show then this text should be seen" width="700">
-</p>
-
 Which can also be displayed in a table:
 
 <p align="center">
@@ -29,4 +23,10 @@ We followed through with four transformers:
 
 <p align="center">
   <img src="images/AUC table full.png" alt="if the following image didnt show then this text should be seen" width="700">
+</p>
+
+The Area-Under-Curve (AUC) per frozen model can be seen in the following graph, for all frozen models:
+
+<p align="center">
+  <img src="images/AUC per frozen model.png" alt="if the following image didnt show then this text should be seen" width="700">
 </p>
