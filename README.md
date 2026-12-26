@@ -14,11 +14,19 @@ The Area-Under-Curve (AUC) per frozen model can be seen in the following graph:
 
 Which can also be displayed in a table:
 
-<img width="629" height="227" alt="image" src="https://github.com/user-attachments/assets/810d68cc-aba2-4fb2-b0c6-efe40aafc325" />
-
+<p align="center">
+  <img src="images/AUC table.png" alt="if the following image didnt show then this text should be seen" width="700">
+</p>
 
 A lot of data analysis was done on the first 5 models benchmarked. For example, a Grad-CAM was used to analyze why certain models failed on specific tumor types (mentionned in paper):
 
 <p align="center">
   <img src="images/grad-CAM.png" alt="if the following image didnt show then this text should be seen" width="700">
+</p>
+
+We then followed by adding a few more frontier models to the benchmark, yet did not thoroughly analyze them.
+We followed through with four transformers:
+
+<p align="center">
+  <img src="images/AUC table full.png" alt="if the following image didnt show then this text should be seen" width="700">
 </p>
